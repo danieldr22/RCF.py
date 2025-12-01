@@ -1,0 +1,12 @@
+==================================================
+RELATÓRIO DE SISTEMA DE RECONHECIMENTO FACIAL
+Gerado em: 06/11/2025 14:55:06
+==================================================
+
+PESSOA: daniel
+  - Visto pela primeira vez: 05/11/2025 às 14:55:34
+  - Visto pela última vez:   06/11/2025 às 14:54:57
+  - Total de Visitas:        2
+  - Tempo Total Presente:    3m 36s
+  - Média de Tempo/Visita:   1m 48s
+--------------------------------------------------
